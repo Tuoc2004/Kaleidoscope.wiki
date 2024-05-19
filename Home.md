@@ -1,0 +1,2 @@
+- Theo nghiên cứu mà nhóm tổng hợp được, 50% dân số cả nước chưa thể nói và hiểu được tiếng anh, vậy nên dự án được phát triển với niềm mong muốn tất cả mọi người đều có thể thành thạo ngôn ngữ này
+- Vì vậy, tệp khách hàng mà dự án hướng tới là ở tất cả mọi độ tuổi, từ trẻ nhỏ đến người già, miễn là họ muốn học, hiểu và biết tiếng anh
